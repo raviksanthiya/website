@@ -1,0 +1,91 @@
+=====================================
+SANTHIYA RAVI - PORTFOLIO WEBSITE
+Quick Start Guide
+=====================================
+
+🚀 HOW TO VIEW THE WEBSITE:
+
+METHOD 1 - Direct Opening (Simple):
+1. Double-click on "index.html" file
+2. It will open in your default web browser
+3. That's it! Enjoy the portfolio.
+
+METHOD 2 - Using Local Server (Recommended):
+1. Open Terminal/Command Prompt
+2. Navigate to this folder:
+   cd path/to/santhiyaravi
+3. Run one of these commands:
+   - Python: python -m http.server 8000
+   - Node.js: npx http-server
+4. Open browser and go to: http://localhost:8000
+
+=====================================
+✨ FEATURES TO EXPLORE:
+=====================================
+
+1. DARK MODE TOGGLE
+   - Click the moon/sun icon in the navigation bar
+   - Toggle between light and dark themes
+   - Your preference is saved automatically
+
+2. SMOOTH NAVIGATION
+   - Click any navigation menu item
+   - Smooth scroll to sections
+   - Active section is highlighted
+
+3. EXPERIENCE TIMELINE
+   - Each role shows title, company and dates
+
+4. ANIMATED SKILLS
+   - Scroll to Skills section and filter by category
+   - Hover a card to see tools and results
+
+5. PROJECTS
+   - M25 Rent Finder (personal AI project)
+   - Earlier commercial projects
+
+6. EDUCATION ACCORDION
+   - Click on education entries
+   - Expand/collapse details
+   - One opens at a time
+
+7. CONTACT FORM
+   - Fill in your details
+   - Real-time validation
+   - Note: the form does not send messages yet (needs a form service)
+
+=====================================
+📱 MOBILE VIEWING:
+=====================================
+
+- Fully responsive on all devices
+- Hamburger menu on mobile
+- Touch-friendly interactions
+- Optimized images
+
+=====================================
+🎨 CUSTOMIZATION:
+=====================================
+
+To customize content:
+1. Open index.html in a text editor
+2. Find the section you want to edit
+3. Update text, links, or images
+4. Save and refresh browser
+
+To change colors:
+1. Open style.css
+2. Edit CSS variables at the top
+3. Save and refresh browser
+
+=====================================
+📧 CONTACT:
+=====================================
+
+Email: ravik.santhiya@gmail.com
+Phone: +44 7823 569449
+
+=====================================
+© 2026 Santhiya Ravi. All rights reserved.
+=====================================
+
