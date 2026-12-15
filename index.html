@@ -38,9 +38,9 @@
             <ul class="nav-menu" id="navMenu">
                 <li><a href="#home" class="nav-link">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
         </div>
@@ -67,7 +67,7 @@
         <div class="hero-center">
             <p class="hero-small-text">I'M SANTHIYA AND I'M A</p>
             <h1 class="hero-large-text"><span id="typedRole"></span></h1>
-            <a href="#about" class="hero-work-btn">View My Work</a>
+            <a href="#projects" class="hero-work-btn">View My Work</a>
         </div>
     </section>
 
@@ -146,6 +146,118 @@
                         <div class="milestone-content">
                             <h3>Bachelor's in Computer Engineering</h3>
                             <p>Anna University</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card project-card--featured">
+                    <div class="project-image project-image--shot">
+                        <a href="Image/Featured-projects/m25-rent-finder.jpg" target="_blank" rel="noopener" aria-label="Open the M25 Rent Finder screenshot full size"><img src="Image/Featured-projects/m25-rent-finder.jpg" alt="M25 Rent Finder map of London with the Northern, Victoria and Elizabeth lines highlighted and the Camden borough panel open" loading="lazy"></a>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-kicker">Personal project · Built with AI · 2026</span>
+                        <h3 class="project-title">M25 Rent Finder</h3>
+                        <p class="project-description">
+                            An interactive map I built with Claude to make my own room search in London easier. It draws
+                            all 33 boroughs inside the M25 with their Tube, Overground, DLR, Elizabeth line and tram routes.
+                            Tap a borough to see its areas, lines and attractions, and new rental listings appear on the map
+                            automatically twice a day.
+                        </p>
+                        <ul class="project-steps">
+                            <li><strong>Map.</strong> Open data for borough boundaries, lines, stations and postcode districts, drawn with D3.js into one self-contained page.</li>
+                            <li><strong>Borough panel.</strong> Each borough lists its areas, the lines and stations that serve it, and popular attractions.</li>
+                            <li><strong>Automated listings.</strong> A scheduled Claude task reads my SpareRoom alert emails at about 8am and 6pm and adds each listing to a private store that only I can see.</li>
+                            <li><strong>Getting around.</strong> The TfL API finds the nearest stations and bus stops for each listing, and I can filter by rent and features.</li>
+                        </ul>
+                        <p class="project-note">I worked with Claude as a build partner: I set what the map needed to show and how it should behave, tested each version, and asked for changes until it worked the way I search.</p>
+                        <div class="project-tags">
+                            <span class="tag">Claude</span>
+                            <span class="tag">D3.js</span>
+                            <span class="tag">TfL API</span>
+                            <span class="tag">Gmail automation</span>
+                            <span class="tag">Open data</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card project-card--featured">
+                    <div class="project-image project-image--shot">
+                        <a href="trip-finder/" target="_blank" rel="noopener" aria-label="Open the Visa-smart Trip Finder"><img src="Image/Featured-projects/trip-finder.jpg" alt="Visa-smart Trip Finder showing the best places for Indian passport holders to visit in April, with temperature, trip length, daily cost and visa status for each country" loading="lazy"></a>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-kicker">Personal project · Built with AI · 2026</span>
+                        <h3 class="project-title">Visa-smart Trip Finder</h3>
+                        <p class="project-description">
+                            A travel planner I built with Claude that starts from your passport. Choose a citizenship to see
+                            every country you can visit visa free, with a visa on arrival or with a visa in advance, or pick a
+                            month to see where is at its best, with the visa status beside every country.
+                        </p>
+                        <a class="project-link" href="trip-finder/" target="_blank" rel="noopener">Try the Trip Finder →</a>
+                        <div class="project-tags">
+                            <span class="tag">Claude</span>
+                            <span class="tag">GitHub Actions</span>
+                            <span class="tag">Open data</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">APIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="Image/Featured-projects/crm 5E.jpg" alt="CRM Campaign for 5E Ltd" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">CRM Campaign for 5E Ltd.</h3>
+                        <p class="project-description">
+                            Built HubSpot lifecycle campaigns across 500+ learner journeys, improving student and partner engagement.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HubSpot</span>
+                            <span class="tag">Mailchimp</span>
+                            <span class="tag">CRM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="Image/Featured-projects/snack pack.png" alt="Snack Pack Launch in Nigeria" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Snack Pack Launch in Nigeria</h3>
+                        <p class="project-description">
+                            Led Multipro's first extruded snack launch with 200+ daily user trials.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Product Launch</span>
+                            <span class="tag">BTL Marketing</span>
+                            <span class="tag">Canva</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="Image/Featured-projects/gtm.png" alt="Insurance Product GTM Strategy" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Insurance Product GTM Strategy</h3>
+                        <p class="project-description">
+                            Developed retailer-focused strategy for TVS Electronics based on 1,000+ survey responses.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Excel</span>
+                            <span class="tag">Data Analysis</span>
+                            <span class="tag">Strategy</span>
                         </div>
                     </div>
                 </div>
@@ -253,13 +365,6 @@
                   <path d="M10 17l-4-4 1.4-1.4L10 14.2l6.6-6.6L18 9l-8 8z"/>
                 </svg>
               </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">95%</span>
-              </div>
             </div>
             <h3 class="skill-name">Sales Methodology Rollout (MEDDPICC)</h3>
             <p class="skill-description">Launched MEDDPICC at Sales Kickoff with team workshops, then reinforced it in deal reviews and tools.</p>
@@ -281,13 +386,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M12 2l4 7H8l4-7zm0 20l-4-7h8l-4 7zM2 12l7-4v8l-7-4zm20 0l-7 4V8l7 4z"/>
                 </svg>
-              </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">95%</span>
               </div>
             </div>
             <h3 class="skill-name">Sales Tech Stack Ownership</h3>
@@ -311,13 +409,6 @@
                   <path d="M4 18h3V8H4v10zm6 0h3V4h-3v14zm6 0h4v-7h-4v7z"/>
                 </svg>
               </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">92%</span>
-              </div>
             </div>
             <h3 class="skill-name">Conversation Intelligence (Gong)</h3>
             <p class="skill-description">Launched Gong for Sales and Client Services, with permission profiles, a help hub and office hours.</p>
@@ -339,13 +430,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M4 4h7v16H4a1 1 0 01-1-1V5a1 1 0 011-1zm9 0h7a1 1 0 011 1v14a1 1 0 01-1 1h-7V4z"/>
                 </svg>
-              </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">93%</span>
               </div>
             </div>
             <h3 class="skill-name">Content Enablement (Highspot)</h3>
@@ -369,13 +453,6 @@
                   <path d="M16 11a3 3 0 100-6 3 3 0 000 6zm-8 0a3 3 0 100-6 3 3 0 000 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 2 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/>
                 </svg>
               </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">92%</span>
-              </div>
             </div>
             <h3 class="skill-name">Change Management &amp; Adoption</h3>
             <p class="skill-description">Impact and readiness assessments, stakeholder mapping and champions before every launch.</p>
@@ -397,13 +474,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M16 11a3 3 0 100-6 3 3 0 000 6zm-8 0a3 3 0 100-6 3 3 0 000 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 2 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/>
                 </svg>
-              </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">90%</span>
               </div>
             </div>
             <h3 class="skill-name">Onboarding &amp; Training Design</h3>
@@ -427,13 +497,6 @@
                   <path d="M12 2l4 7H8l4-7zm0 20l-4-7h8l-4 7zM2 12l7-4v8l-7-4zm20 0l-7 4V8l7 4z"/>
                 </svg>
               </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">88%</span>
-              </div>
             </div>
             <h3 class="skill-name">Sales Kickoff &amp; Commercial Events</h3>
             <p class="skill-description">Part of the Sales Kickoff planning team, shaping the agenda, content and workshops.</p>
@@ -455,13 +518,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M9 3v2H7a2 2 0 00-2 2v2H3v2h2v2H3v2h2v2a2 2 0 002 2h2v2h2v-2h2v2h2v-2h2a2 2 0 002-2v-2h2v-2h-2v-2h2V9h-2V7a2 2 0 00-2-2h-2V3h-2v2h-2V3H9zm-2 4h10v10H7V7z"/>
                 </svg>
-              </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">88%</span>
               </div>
             </div>
             <h3 class="skill-name">AI Integrations (MCP)</h3>
@@ -485,13 +541,6 @@
                   <path d="M9 3v2H7a2 2 0 00-2 2v2H3v2h2v2H3v2h2v2a2 2 0 002 2h2v2h2v-2h2v2h2v-2h2a2 2 0 002-2v-2h2v-2h-2v-2h2V9h-2V7a2 2 0 00-2-2h-2V3h-2v2h-2V3H9zm-2 4h10v10H7V7z"/>
                 </svg>
               </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">85%</span>
-              </div>
             </div>
             <h3 class="skill-name">APIs &amp; Workflow Automation</h3>
             <p class="skill-description">Scripts and workflows that remove manual admin from enablement operations.</p>
@@ -513,13 +562,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M9 3v2H7a2 2 0 00-2 2v2H3v2h2v2H3v2h2v2a2 2 0 002 2h2v2h2v-2h2v2h2v-2h2a2 2 0 002-2v-2h2v-2h-2v-2h2V9h-2V7a2 2 0 00-2-2h-2V3h-2v2h-2V3H9zm-2 4h10v10H7V7z"/>
                 </svg>
-              </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">82%</span>
               </div>
             </div>
             <h3 class="skill-name">Data Tools &amp; Automation</h3>
@@ -543,13 +585,6 @@
                   <path d="M4 18h3V8H4v10zm6 0h3V4h-3v14zm6 0h4v-7h-4v7z"/>
                 </svg>
               </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">88%</span>
-              </div>
             </div>
             <h3 class="skill-name">Enablement Analytics &amp; Reporting</h3>
             <p class="skill-description">Turn tool exports into adoption and coverage reports for leadership.</p>
@@ -571,13 +606,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M4 4h7v16H4a1 1 0 01-1-1V5a1 1 0 011-1zm9 0h7a1 1 0 011 1v14a1 1 0 01-1 1h-7V4z"/>
                 </svg>
-              </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">90%</span>
               </div>
             </div>
             <h3 class="skill-name">Vendor Management &amp; Business Cases</h3>
@@ -601,13 +629,6 @@
                   <path d="M12 2l4 7H8l4-7zm0 20l-4-7h8l-4 7zM2 12l7-4v8l-7-4zm20 0l-7 4V8l7 4z"/>
                 </svg>
               </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">88%</span>
-              </div>
             </div>
             <h3 class="skill-name">Sales &amp; Account Management</h3>
             <p class="skill-description">Led field sales teams and international client portfolios before moving into enablement.</p>
@@ -629,13 +650,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M4 18h3V8H4v10zm6 0h3V4h-3v14zm6 0h4v-7h-4v7z"/>
                 </svg>
-              </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">85%</span>
               </div>
             </div>
             <h3 class="skill-name">Marketing &amp; Content</h3>
@@ -659,13 +673,6 @@
                   <path d="M16 11a3 3 0 100-6 3 3 0 000 6zm-8 0a3 3 0 100-6 3 3 0 000 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 2 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/>
                 </svg>
               </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">82%</span>
-              </div>
             </div>
             <h3 class="skill-name">CRM Platforms</h3>
             <p class="skill-description">Pipeline, field and reporting work across CRMs.</p>
@@ -688,13 +695,6 @@
                   <path d="M10 17l-4-4 1.4-1.4L10 14.2l6.6-6.6L18 9l-8 8z"/>
                 </svg>
               </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">100%</span>
-              </div>
             </div>
             <h3 class="skill-name">Highspot Solution Owner Essentials</h3>
             <p class="skill-description">Sales enablement platform administration, content governance and rollout.</p>
@@ -716,13 +716,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M10 17l-4-4 1.4-1.4L10 14.2l6.6-6.6L18 9l-8 8z"/>
                 </svg>
-              </div>
-              <div class="skill-progress-ring">
-                <svg class="progress-ring" width="60" height="60">
-                  <circle class="progress-ring-circle-bg" stroke="#FFE4E1" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                  <circle class="progress-ring-circle" stroke="#FFC0CB" stroke-width="4" fill="transparent" r="26" cx="30" cy="30"/>
-                </svg>
-                <span class="progress-text">100%</span>
               </div>
             </div>
             <h3 class="skill-name">MEDDPICC Masterclass</h3>
@@ -1171,183 +1164,6 @@
       </script>
     </section>
 
-
-    <!-- Projects Section -->
-    <section id="projects" class="section projects-section">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card project-card--featured">
-                    <div class="project-image project-image--shot">
-                        <a href="Image/Featured-projects/m25-rent-finder.jpg" target="_blank" rel="noopener" aria-label="Open the M25 Rent Finder screenshot full size"><img src="Image/Featured-projects/m25-rent-finder.jpg" alt="M25 Rent Finder map of London with the Northern, Victoria and Elizabeth lines highlighted and the Camden borough panel open" loading="lazy"></a>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-kicker">Personal project · Built with AI · 2026</span>
-                        <h3 class="project-title">M25 Rent Finder</h3>
-                        <p class="project-description">
-                            An interactive map I built with Claude to make my own room search in London easier. It draws
-                            all 33 boroughs inside the M25 with their Tube, Overground, DLR, Elizabeth line and tram routes.
-                            Tap a borough to see its areas, lines and attractions, and new rental listings appear on the map
-                            automatically twice a day.
-                        </p>
-                        <ul class="project-steps">
-                            <li><strong>Map.</strong> Open data for borough boundaries, lines, stations and postcode districts, drawn with D3.js into one self-contained page.</li>
-                            <li><strong>Borough panel.</strong> Each borough lists its areas, the lines and stations that serve it, and popular attractions.</li>
-                            <li><strong>Automated listings.</strong> A scheduled Claude task reads my SpareRoom alert emails at about 8am and 6pm and adds each listing to a private store that only I can see.</li>
-                            <li><strong>Getting around.</strong> The TfL API finds the nearest stations and bus stops for each listing, and I can filter by rent and features.</li>
-                        </ul>
-                        <p class="project-note">I worked with Claude as a build partner: I set what the map needed to show and how it should behave, tested each version, and asked for changes until it worked the way I search.</p>
-                        <div class="project-tags">
-                            <span class="tag">Claude</span>
-                            <span class="tag">D3.js</span>
-                            <span class="tag">TfL API</span>
-                            <span class="tag">Gmail automation</span>
-                            <span class="tag">Open data</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card project-card--featured">
-                    <div class="project-image project-image--shot">
-                        <a href="trip-finder/" target="_blank" rel="noopener" aria-label="Open the Visa-smart Trip Finder"><img src="Image/Featured-projects/trip-finder.jpg" alt="Visa-smart Trip Finder showing the best places for Indian passport holders to visit in April, with temperature, trip length, daily cost and visa status for each country" loading="lazy"></a>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-kicker">Personal project · Built with AI · 2026</span>
-                        <h3 class="project-title">Visa-smart Trip Finder</h3>
-                        <p class="project-description">
-                            A travel planner I built with Claude that starts from your passport. Choose a citizenship to see
-                            every country you can visit visa free, with a visa on arrival or with a visa in advance, or pick a
-                            month to see where is at its best, with the visa status beside every country.
-                        </p>
-                        <a class="project-link" href="trip-finder/" target="_blank" rel="noopener">Try the Trip Finder →</a>
-                        <div class="project-tags">
-                            <span class="tag">Claude</span>
-                            <span class="tag">GitHub Actions</span>
-                            <span class="tag">Open data</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">APIs</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="Image/Featured-projects/crm 5E.jpg" alt="CRM Campaign for 5E Ltd" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">CRM Campaign for 5E Ltd.</h3>
-                        <p class="project-description">
-                            Built HubSpot lifecycle campaigns across 500+ learner journeys, improving student and partner engagement.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">HubSpot</span>
-                            <span class="tag">Mailchimp</span>
-                            <span class="tag">CRM</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="Image/Featured-projects/snack pack.png" alt="Snack Pack Launch in Nigeria" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Snack Pack Launch in Nigeria</h3>
-                        <p class="project-description">
-                            Led Multipro's first extruded snack launch with 200+ daily user trials.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Product Launch</span>
-                            <span class="tag">BTL Marketing</span>
-                            <span class="tag">Canva</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="Image/Featured-projects/gtm.png" alt="Insurance Product GTM Strategy" loading="lazy">
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Insurance Product GTM Strategy</h3>
-                        <p class="project-description">
-                            Developed retailer-focused strategy for TVS Electronics based on 1,000+ survey responses.
-                        </p>
-                        <div class="project-tags">
-                            <span class="tag">Excel</span>
-                            <span class="tag">Data Analysis</span>
-                            <span class="tag">Strategy</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="section education-section">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="education-accordion">
-                <div class="accordion-item">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-title">
-                            <i class="fas fa-graduation-cap"></i>
-                            <div>
-                                <h3>Master of Science: Marketing</h3>
-                                <p>Queen Mary University of London</p>
-                            </div>
-                        </div>
-                        <div class="accordion-meta">
-                            <span class="accordion-date">09/2024 - 09/2025 (Graduated)</span>
-                            <i class="fas fa-chevron-down accordion-icon"></i>
-                        </div>
-                    </button>
-                    <div class="accordion-content">
-                        <p>London, UK</p>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-title">
-                            <i class="fas fa-graduation-cap"></i>
-                            <div>
-                                <h3>MBA/PGDM</h3>
-                                <p>Indian Institute of Management Tiruchirappalli</p>
-                            </div>
-                        </div>
-                        <div class="accordion-meta">
-                            <span class="accordion-date">06/2016 - 03/2018</span>
-                            <i class="fas fa-chevron-down accordion-icon"></i>
-                        </div>
-                    </button>
-                    <div class="accordion-content">
-                        <p>India</p>
-                    </div>
-                </div>
-
-                <div class="accordion-item">
-                    <button class="accordion-header" aria-expanded="false">
-                        <div class="accordion-title">
-                            <i class="fas fa-graduation-cap"></i>
-                            <div>
-                                <h3>Bachelor’s in Engineering: Computer Engineering</h3>
-                                <p>Anna University</p>
-                            </div>
-                        </div>
-                        <div class="accordion-meta">
-                            <span class="accordion-date">08/2012 - 04/2016</span>
-                            <i class="fas fa-chevron-down accordion-icon"></i>
-                        </div>
-                    </button>
-                    <div class="accordion-content">
-                        <p>India</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- Contact Section -->
     <section id="contact" class="section contact-section">
