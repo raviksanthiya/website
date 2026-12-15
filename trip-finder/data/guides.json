@@ -1,0 +1,2601 @@
+{
+ "FR": {
+  "city": "Paris",
+  "t": [
+   8,
+   9,
+   13,
+   16,
+   20,
+   23,
+   26,
+   25,
+   21,
+   16,
+   11,
+   8
+  ],
+  "best": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "days": [
+   5,
+   8
+  ],
+  "cost": 160,
+  "see": [
+   "Eiffel Tower, Louvre and Montmartre in Paris",
+   "Loire Valley châteaux",
+   "French Riviera: Nice, Èze and a day in Monaco",
+   "Mont-Saint-Michel"
+  ],
+  "fest": [
+   [
+    2,
+    "Nice Carnival and Menton Lemon Festival"
+   ],
+   [
+    6,
+    "Fête de la Musique (21 Jun)"
+   ],
+   [
+    7,
+    "Bastille Day (14 Jul)"
+   ],
+   [
+    12,
+    "Strasbourg Christmas market"
+   ]
+  ],
+  "ll": [
+   48.86,
+   2.35
+  ]
+ },
+ "ES": {
+  "city": "Madrid",
+  "t": [
+   10,
+   12,
+   16,
+   18,
+   22,
+   28,
+   32,
+   31,
+   26,
+   19,
+   13,
+   10
+  ],
+  "best": [
+   3,
+   4,
+   5,
+   9,
+   10
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 120,
+  "see": [
+   "Alhambra, Granada",
+   "Sagrada Família and Gaudí in Barcelona",
+   "Seville old town and Alcázar",
+   "Madrid’s Prado and tapas bars"
+  ],
+  "fest": [
+   [
+    3,
+    "Las Fallas, Valencia (mid-Mar)"
+   ],
+   [
+    4,
+    "Feria de Abril, Seville"
+   ],
+   [
+    7,
+    "San Fermín, Pamplona"
+   ],
+   [
+    8,
+    "La Tomatina, Buñol"
+   ]
+  ],
+  "ll": [
+   40.42,
+   -3.7
+  ]
+ },
+ "IT": {
+  "city": "Rome",
+  "t": [
+   12,
+   13,
+   16,
+   19,
+   23,
+   28,
+   31,
+   31,
+   27,
+   22,
+   16,
+   13
+  ],
+  "best": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 150,
+  "see": [
+   "Colosseum and Vatican, Rome",
+   "Florence and Tuscan hill towns",
+   "Venice canals",
+   "Amalfi Coast"
+  ],
+  "fest": [
+   [
+    2,
+    "Venice Carnival"
+   ],
+   [
+    4,
+    "Easter in Rome (Mar/Apr)"
+   ],
+   [
+    7,
+    "Palio di Siena (2 Jul and 16 Aug)"
+   ],
+   [
+    8,
+    "Venice Film Festival (late Aug)"
+   ]
+  ],
+  "ll": [
+   41.9,
+   12.5
+  ]
+ },
+ "PT": {
+  "city": "Lisbon",
+  "t": [
+   15,
+   16,
+   19,
+   20,
+   22,
+   26,
+   28,
+   29,
+   27,
+   23,
+   18,
+   15
+  ],
+  "best": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "days": [
+   5,
+   8
+  ],
+  "cost": 110,
+  "see": [
+   "Lisbon’s Alfama and trams",
+   "Sintra palaces",
+   "Porto and the Douro Valley",
+   "Algarve coast"
+  ],
+  "fest": [
+   [
+    2,
+    "Carnival in Madeira"
+   ],
+   [
+    6,
+    "Santo António (Lisbon) and São João (Porto)"
+   ]
+  ],
+  "ll": [
+   38.72,
+   -9.14
+  ]
+ },
+ "GR": {
+  "city": "Athens",
+  "t": [
+   13,
+   14,
+   17,
+   20,
+   26,
+   31,
+   34,
+   33,
+   29,
+   24,
+   19,
+   15
+  ],
+  "best": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 120,
+  "see": [
+   "Acropolis, Athens",
+   "Santorini sunsets",
+   "Naxos and Milos beaches",
+   "Meteora monasteries"
+  ],
+  "fest": [
+   [
+    4,
+    "Greek Orthodox Easter (Apr/May)"
+   ],
+   [
+    8,
+    "Feast of the Dormition (15 Aug)"
+   ]
+  ],
+  "ll": [
+   37.98,
+   23.73
+  ]
+ },
+ "NL": {
+  "city": "Amsterdam",
+  "t": [
+   6,
+   7,
+   10,
+   14,
+   18,
+   21,
+   23,
+   22,
+   19,
+   15,
+   10,
+   7
+  ],
+  "best": [
+   4,
+   5,
+   6,
+   9
+  ],
+  "days": [
+   3,
+   5
+  ],
+  "cost": 160,
+  "see": [
+   "Amsterdam canals and Rijksmuseum",
+   "Keukenhof tulip gardens (mid-Mar to early May)",
+   "Zaanse Schans windmills",
+   "Rotterdam architecture"
+  ],
+  "fest": [
+   [
+    3,
+    "Keukenhof opens (mid-Mar)"
+   ],
+   [
+    4,
+    "King’s Day (27 Apr) and tulip peak"
+   ],
+   [
+    8,
+    "Amsterdam Pride"
+   ]
+  ],
+  "ll": [
+   52.37,
+   4.9
+  ]
+ },
+ "DE": {
+  "city": "Berlin",
+  "t": [
+   3,
+   5,
+   9,
+   15,
+   19,
+   22,
+   25,
+   24,
+   19,
+   14,
+   8,
+   4
+  ],
+  "best": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "days": [
+   6,
+   9
+  ],
+  "cost": 130,
+  "see": [
+   "Berlin history and nightlife",
+   "Neuschwanstein Castle, Bavaria",
+   "Munich beer halls",
+   "Rhine Valley castles"
+  ],
+  "fest": [
+   [
+    2,
+    "Cologne Carnival"
+   ],
+   [
+    9,
+    "Oktoberfest, Munich (late Sep to early Oct)"
+   ],
+   [
+    12,
+    "Christmas markets everywhere"
+   ]
+  ],
+  "ll": [
+   52.52,
+   13.4
+  ]
+ },
+ "CH": {
+  "city": "Zurich",
+  "t": [
+   3,
+   5,
+   10,
+   14,
+   18,
+   22,
+   24,
+   24,
+   19,
+   14,
+   8,
+   4
+  ],
+  "best": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   12
+  ],
+  "days": [
+   5,
+   7
+  ],
+  "cost": 250,
+  "see": [
+   "Jungfraujoch, the “Top of Europe”",
+   "Zermatt and the Matterhorn",
+   "Lucerne and Lake Geneva",
+   "Glacier Express train"
+  ],
+  "fest": [
+   [
+    1,
+    "Ski season at its best"
+   ],
+   [
+    2,
+    "Basel Fasnacht carnival"
+   ],
+   [
+    7,
+    "Montreux Jazz Festival"
+   ]
+  ],
+  "ll": [
+   47.37,
+   8.54
+  ]
+ },
+ "AT": {
+  "city": "Vienna",
+  "t": [
+   3,
+   6,
+   11,
+   16,
+   21,
+   24,
+   27,
+   26,
+   21,
+   15,
+   8,
+   4
+  ],
+  "best": [
+   5,
+   6,
+   9,
+   12
+  ],
+  "days": [
+   4,
+   6
+  ],
+  "cost": 140,
+  "see": [
+   "Vienna palaces and coffee houses",
+   "Salzburg old town",
+   "Hallstatt lakeside village",
+   "Tyrol Alps"
+  ],
+  "fest": [
+   [
+    1,
+    "Vienna ball season"
+   ],
+   [
+    7,
+    "Salzburg Festival (Jul to Aug)"
+   ],
+   [
+    12,
+    "Christmas markets"
+   ]
+  ],
+  "ll": [
+   48.21,
+   16.37
+  ]
+ },
+ "CZ": {
+  "city": "Prague",
+  "t": [
+   2,
+   4,
+   9,
+   15,
+   20,
+   23,
+   25,
+   25,
+   20,
+   14,
+   7,
+   3
+  ],
+  "best": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   12
+  ],
+  "days": [
+   3,
+   5
+  ],
+  "cost": 90,
+  "see": [
+   "Prague Castle and Charles Bridge",
+   "Český Krumlov",
+   "Kutná Hora",
+   "Czech beer halls"
+  ],
+  "fest": [
+   [
+    5,
+    "Prague Spring music festival"
+   ],
+   [
+    12,
+    "Prague Christmas markets"
+   ]
+  ],
+  "ll": [
+   50.08,
+   14.44
+  ]
+ },
+ "HU": {
+  "city": "Budapest",
+  "t": [
+   3,
+   6,
+   12,
+   17,
+   22,
+   26,
+   28,
+   28,
+   23,
+   16,
+   9,
+   4
+  ],
+  "best": [
+   4,
+   5,
+   6,
+   9,
+   10,
+   12
+  ],
+  "days": [
+   3,
+   4
+  ],
+  "cost": 85,
+  "see": [
+   "Széchenyi and Gellért thermal baths",
+   "Parliament and Danube views",
+   "Ruin bars",
+   "Lake Balaton"
+  ],
+  "fest": [
+   [
+    8,
+    "Sziget Festival"
+   ],
+   [
+    12,
+    "Christmas fair"
+   ]
+  ],
+  "ll": [
+   47.5,
+   19.04
+  ]
+ },
+ "HR": {
+  "city": "Dubrovnik",
+  "t": [
+   12,
+   13,
+   15,
+   18,
+   23,
+   27,
+   30,
+   30,
+   26,
+   22,
+   17,
+   13
+  ],
+  "best": [
+   5,
+   6,
+   9,
+   10
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 110,
+  "see": [
+   "Dubrovnik city walls",
+   "Plitvice Lakes",
+   "Split and Hvar island",
+   "Kayaking the Adriatic"
+  ],
+  "fest": [
+   [
+    7,
+    "Dubrovnik Summer Festival (Jul to Aug)"
+   ],
+   [
+    7,
+    "Ultra Europe, Split"
+   ]
+  ],
+  "ll": [
+   42.65,
+   18.09
+  ]
+ },
+ "NO": {
+  "city": "Oslo",
+  "t": [
+   -2,
+   -1,
+   4,
+   10,
+   16,
+   20,
+   22,
+   21,
+   16,
+   9,
+   3,
+   -1
+  ],
+  "best": [
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "days": [
+   6,
+   9
+  ],
+  "cost": 230,
+  "see": [
+   "Geiranger and Nærøy fjords",
+   "Northern lights in Tromsø (Sep to Mar)",
+   "Lofoten Islands",
+   "Bergen and the Flåm Railway"
+  ],
+  "fest": [
+   [
+    1,
+    "Northern lights season"
+   ],
+   [
+    6,
+    "Midnight sun in the north"
+   ]
+  ],
+  "ll": [
+   59.91,
+   10.75
+  ]
+ },
+ "SE": {
+  "city": "Stockholm",
+  "t": [
+   -1,
+   -1,
+   3,
+   9,
+   16,
+   21,
+   23,
+   22,
+   16,
+   10,
+   4,
+   0
+  ],
+  "best": [
+   3,
+   5,
+   6,
+   7,
+   8
+  ],
+  "days": [
+   5,
+   7
+  ],
+  "cost": 180,
+  "see": [
+   "Gamla Stan, Stockholm’s old town",
+   "Abisko and Kiruna for northern lights",
+   "Icehotel, Jukkasjärvi (Dec to Apr)",
+   "Stockholm archipelago"
+  ],
+  "fest": [
+   [
+    6,
+    "Midsummer"
+   ],
+   [
+    12,
+    "St Lucia Day (13 Dec)"
+   ]
+  ],
+  "ll": [
+   59.33,
+   18.07
+  ]
+ },
+ "IS": {
+  "city": "Reykjavík",
+  "t": [
+   3,
+   3,
+   4,
+   7,
+   10,
+   13,
+   15,
+   14,
+   11,
+   7,
+   4,
+   3
+  ],
+  "best": [
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "days": [
+   6,
+   8
+  ],
+  "cost": 250,
+  "see": [
+   "Golden Circle",
+   "Northern lights (Sep to Apr)",
+   "Blue Lagoon",
+   "South coast waterfalls and Jökulsárlón"
+  ],
+  "fest": [
+   [
+    2,
+    "Winter Lights Festival"
+   ],
+   [
+    6,
+    "Midnight sun"
+   ],
+   [
+    11,
+    "Iceland Airwaves"
+   ]
+  ],
+  "ll": [
+   64.15,
+   -21.94
+  ]
+ },
+ "IE": {
+  "city": "Dublin",
+  "t": [
+   8,
+   9,
+   11,
+   13,
+   15,
+   18,
+   20,
+   19,
+   17,
+   14,
+   10,
+   8
+  ],
+  "best": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "days": [
+   5,
+   7
+  ],
+  "cost": 150,
+  "see": [
+   "Cliffs of Moher",
+   "Ring of Kerry",
+   "Dublin pubs and Trinity College",
+   "Connemara"
+  ],
+  "fest": [
+   [
+    3,
+    "St Patrick’s Day (17 Mar)"
+   ],
+   [
+    9,
+    "Galway Oyster Festival"
+   ]
+  ],
+  "ll": [
+   53.35,
+   -6.26
+  ]
+ },
+ "GB": {
+  "city": "London",
+  "t": [
+   8,
+   9,
+   12,
+   15,
+   18,
+   21,
+   24,
+   23,
+   20,
+   16,
+   11,
+   8
+  ],
+  "best": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 180,
+  "see": [
+   "London museums and the West End",
+   "Edinburgh and the Scottish Highlands",
+   "Bath, the Cotswolds and Stonehenge",
+   "Lake District"
+  ],
+  "fest": [
+   [
+    8,
+    "Edinburgh Festival Fringe"
+   ],
+   [
+    8,
+    "Notting Hill Carnival"
+   ],
+   [
+    12,
+    "Hogmanay, Edinburgh"
+   ]
+  ],
+  "ll": [
+   51.51,
+   -0.13
+  ]
+ },
+ "MT": {
+  "city": "Valletta",
+  "t": [
+   16,
+   16,
+   18,
+   20,
+   24,
+   29,
+   32,
+   32,
+   29,
+   25,
+   21,
+   17
+  ],
+  "best": [
+   3,
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "days": [
+   4,
+   6
+  ],
+  "cost": 110,
+  "see": [
+   "Valletta and Mdina",
+   "Blue Lagoon, Comino",
+   "Gozo island",
+   "Diving and boat trips"
+  ],
+  "fest": [
+   [
+    2,
+    "Malta Carnival"
+   ],
+   [
+    3,
+    "Holy Week processions (Mar/Apr)"
+   ],
+   [
+    12,
+    "Christmas cribs and lights"
+   ]
+  ],
+  "ll": [
+   35.9,
+   14.51
+  ]
+ },
+ "TR": {
+  "city": "Istanbul",
+  "t": [
+   9,
+   9,
+   12,
+   17,
+   22,
+   27,
+   29,
+   29,
+   25,
+   20,
+   15,
+   11
+  ],
+  "best": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 80,
+  "see": [
+   "Hagia Sophia and the Grand Bazaar, Istanbul",
+   "Hot-air balloons over Cappadocia",
+   "Pamukkale terraces",
+   "Turquoise Coast: Antalya and Fethiye"
+  ],
+  "fest": [
+   [
+    4,
+    "Istanbul Tulip Festival"
+   ],
+   [
+    12,
+    "Whirling Dervish festival, Konya"
+   ]
+  ],
+  "ll": [
+   41.01,
+   28.98
+  ]
+ },
+ "JP": {
+  "city": "Tokyo",
+  "t": [
+   10,
+   10,
+   14,
+   19,
+   23,
+   26,
+   30,
+   31,
+   27,
+   22,
+   17,
+   12
+  ],
+  "best": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 140,
+  "see": [
+   "Tokyo neighbourhoods",
+   "Kyoto temples",
+   "Mount Fuji and Hakone",
+   "Hiroshima and Miyajima",
+   "Osaka street food"
+  ],
+  "fest": [
+   [
+    2,
+    "Sapporo Snow Festival"
+   ],
+   [
+    4,
+    "Cherry blossoms (late Mar to Apr)"
+   ],
+   [
+    7,
+    "Gion Matsuri, Kyoto"
+   ],
+   [
+    11,
+    "Autumn leaves"
+   ]
+  ],
+  "ll": [
+   35.68,
+   139.69
+  ]
+ },
+ "KR": {
+  "city": "Seoul",
+  "t": [
+   2,
+   5,
+   11,
+   18,
+   23,
+   27,
+   29,
+   30,
+   26,
+   20,
+   12,
+   4
+  ],
+  "best": [
+   4,
+   5,
+   9,
+   10
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 110,
+  "see": [
+   "Seoul palaces and markets",
+   "Busan beaches",
+   "Jeju Island",
+   "DMZ tour"
+  ],
+  "fest": [
+   [
+    4,
+    "Cherry blossoms"
+   ],
+   [
+    5,
+    "Lotus Lantern Festival"
+   ],
+   [
+    10,
+    "Autumn foliage"
+   ]
+  ],
+  "ll": [
+   37.57,
+   126.98
+  ]
+ },
+ "TH": {
+  "city": "Bangkok",
+  "t": [
+   32,
+   33,
+   34,
+   35,
+   34,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32,
+   31
+  ],
+  "best": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 60,
+  "see": [
+   "Bangkok temples and markets",
+   "Chiang Mai old town and elephant sanctuaries",
+   "Krabi and the Phi Phi islands",
+   "Ayutthaya ruins"
+  ],
+  "fest": [
+   [
+    4,
+    "Songkran water festival (13 to 15 Apr)"
+   ],
+   [
+    11,
+    "Loy Krathong and Yi Peng lanterns"
+   ]
+  ],
+  "ll": [
+   13.76,
+   100.5
+  ]
+ },
+ "VN": {
+  "city": "Hanoi",
+  "t": [
+   20,
+   21,
+   23,
+   28,
+   32,
+   33,
+   33,
+   32,
+   31,
+   29,
+   26,
+   22
+  ],
+  "best": [
+   2,
+   3,
+   4,
+   10,
+   11
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 50,
+  "see": [
+   "Ha Long Bay cruise",
+   "Hoi An lantern town",
+   "Hanoi Old Quarter",
+   "Ho Chi Minh City and the Mekong Delta"
+  ],
+  "fest": [
+   [
+    1,
+    "Tết, Lunar New Year (Jan/Feb)"
+   ],
+   [
+    9,
+    "Mid-Autumn Festival"
+   ]
+  ],
+  "ll": [
+   21.03,
+   105.85
+  ]
+ },
+ "ID": {
+  "city": "Bali",
+  "t": [
+   31,
+   31,
+   31,
+   32,
+   31,
+   30,
+   30,
+   30,
+   31,
+   32,
+   32,
+   31
+  ],
+  "best": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 70,
+  "see": [
+   "Ubud rice terraces and temples, Bali",
+   "Nusa Penida cliffs",
+   "Komodo National Park",
+   "Borobudur, Java"
+  ],
+  "fest": [
+   [
+    3,
+    "Nyepi, Bali’s Day of Silence"
+   ],
+   [
+    6,
+    "Bali Arts Festival (Jun to Jul)"
+   ]
+  ],
+  "ll": [
+   -8.65,
+   115.22
+  ]
+ },
+ "MY": {
+  "city": "Kuala Lumpur",
+  "t": [
+   32,
+   33,
+   33,
+   33,
+   33,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "best": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 60,
+  "see": [
+   "Petronas Towers and Batu Caves",
+   "Penang street food",
+   "Langkawi",
+   "Cameron Highlands tea"
+  ],
+  "fest": [
+   [
+    1,
+    "Thaipusam at Batu Caves (Jan/Feb)"
+   ],
+   [
+    8,
+    "Merdeka Day (31 Aug)"
+   ]
+  ],
+  "ll": [
+   3.14,
+   101.69
+  ]
+ },
+ "SG": {
+  "city": "Singapore",
+  "t": [
+   30,
+   31,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31,
+   30
+  ],
+  "best": [
+   2,
+   3,
+   4,
+   7,
+   8
+  ],
+  "days": [
+   3,
+   4
+  ],
+  "cost": 170,
+  "see": [
+   "Gardens by the Bay",
+   "Marina Bay",
+   "Hawker centres",
+   "Sentosa"
+  ],
+  "fest": [
+   [
+    1,
+    "Chinese New Year (Jan/Feb)"
+   ],
+   [
+    10,
+    "Singapore F1 night race (autumn)"
+   ]
+  ],
+  "ll": [
+   1.35,
+   103.82
+  ]
+ },
+ "PH": {
+  "city": "Manila",
+  "t": [
+   30,
+   31,
+   32,
+   34,
+   34,
+   33,
+   32,
+   31,
+   31,
+   31,
+   31,
+   30
+  ],
+  "best": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "days": [
+   8,
+   12
+  ],
+  "cost": 60,
+  "see": [
+   "El Nido and Coron, Palawan",
+   "Boracay",
+   "Chocolate Hills, Bohol",
+   "Siargao surf"
+  ],
+  "fest": [
+   [
+    1,
+    "Sinulog (Cebu) and Ati-Atihan"
+   ],
+   [
+    2,
+    "Panagbenga flower festival, Baguio"
+   ]
+  ],
+  "ll": [
+   14.6,
+   120.98
+  ]
+ },
+ "LK": {
+  "city": "Colombo",
+  "t": [
+   31,
+   31,
+   31,
+   31,
+   31,
+   30,
+   29,
+   29,
+   30,
+   29,
+   29,
+   30
+  ],
+  "best": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "days": [
+   8,
+   12
+  ],
+  "cost": 55,
+  "see": [
+   "Sigiriya Rock",
+   "Kandy and the Ella train ride",
+   "Yala safari",
+   "Galle Fort and the south coast"
+  ],
+  "fest": [
+   [
+    4,
+    "Sinhala and Tamil New Year"
+   ],
+   [
+    8,
+    "Esala Perahera, Kandy (Jul/Aug)"
+   ]
+  ],
+  "ll": [
+   6.93,
+   79.86
+  ]
+ },
+ "NP": {
+  "city": "Kathmandu",
+  "t": [
+   19,
+   21,
+   25,
+   28,
+   29,
+   29,
+   28,
+   28,
+   28,
+   26,
+   23,
+   20
+  ],
+  "best": [
+   3,
+   4,
+   10,
+   11
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 45,
+  "see": [
+   "Everest or Annapurna treks",
+   "Kathmandu’s Durbar Squares",
+   "Pokhara lakeside",
+   "Chitwan National Park"
+  ],
+  "fest": [
+   [
+    3,
+    "Holi"
+   ],
+   [
+    10,
+    "Dashain (Sep/Oct)"
+   ],
+   [
+    11,
+    "Tihar (Oct/Nov)"
+   ]
+  ],
+  "ll": [
+   27.72,
+   85.32
+  ]
+ },
+ "MV": {
+  "city": "Malé",
+  "t": [
+   30,
+   31,
+   31,
+   32,
+   31,
+   31,
+   30,
+   30,
+   30,
+   30,
+   30,
+   30
+  ],
+  "best": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "days": [
+   5,
+   7
+  ],
+  "cost": 300,
+  "see": [
+   "Overwater villas",
+   "Snorkelling with manta rays",
+   "Whale sharks, South Ari Atoll",
+   "Local islands on a budget"
+  ],
+  "fest": [],
+  "tip": "Guesthouses on local islands cost a fraction of resort prices.",
+  "ll": [
+   4.18,
+   73.51
+  ]
+ },
+ "IN": {
+  "city": "Delhi",
+  "t": [
+   21,
+   24,
+   30,
+   36,
+   40,
+   39,
+   35,
+   34,
+   34,
+   33,
+   28,
+   23
+  ],
+  "best": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 45,
+  "see": [
+   "Taj Mahal, Agra",
+   "Jaipur and Rajasthan’s forts",
+   "Kerala backwaters",
+   "Goa beaches",
+   "Varanasi ghats"
+  ],
+  "fest": [
+   [
+    1,
+    "Jaipur Literature Festival"
+   ],
+   [
+    3,
+    "Holi (Mar)"
+   ],
+   [
+    10,
+    "Diwali (Oct/Nov)"
+   ]
+  ],
+  "ll": [
+   28.61,
+   77.21
+  ]
+ },
+ "AE": {
+  "city": "Dubai",
+  "t": [
+   24,
+   25,
+   29,
+   33,
+   38,
+   40,
+   41,
+   41,
+   39,
+   35,
+   30,
+   26
+  ],
+  "best": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "days": [
+   4,
+   5
+  ],
+  "cost": 180,
+  "see": [
+   "Burj Khalifa and Dubai Mall",
+   "Desert safari",
+   "Sheikh Zayed Mosque, Abu Dhabi",
+   "Old Dubai souks"
+  ],
+  "fest": [
+   [
+    1,
+    "Dubai Shopping Festival (Dec to Jan)"
+   ],
+   [
+    11,
+    "Abu Dhabi F1 Grand Prix"
+   ],
+   [
+    12,
+    "New Year at Burj Khalifa"
+   ]
+  ],
+  "ll": [
+   25.2,
+   55.27
+  ]
+ },
+ "JO": {
+  "city": "Amman",
+  "t": [
+   13,
+   14,
+   18,
+   23,
+   28,
+   31,
+   32,
+   33,
+   31,
+   27,
+   20,
+   15
+  ],
+  "best": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "days": [
+   5,
+   7
+  ],
+  "cost": 110,
+  "see": [
+   "Petra",
+   "Wadi Rum desert camp",
+   "Floating in the Dead Sea",
+   "Jerash ruins"
+  ],
+  "fest": [
+   [
+    7,
+    "Jerash Festival"
+   ]
+  ],
+  "ll": [
+   31.95,
+   35.93
+  ]
+ },
+ "KH": {
+  "city": "Siem Reap",
+  "t": [
+   31,
+   33,
+   34,
+   35,
+   34,
+   33,
+   32,
+   32,
+   31,
+   31,
+   30,
+   30
+  ],
+  "best": [
+   11,
+   12,
+   1,
+   2
+  ],
+  "days": [
+   5,
+   7
+  ],
+  "cost": 45,
+  "see": [
+   "Angkor Wat at sunrise",
+   "Phnom Penh",
+   "Koh Rong islands",
+   "Tonlé Sap floating villages"
+  ],
+  "fest": [
+   [
+    4,
+    "Khmer New Year"
+   ],
+   [
+    11,
+    "Water Festival"
+   ]
+  ],
+  "ll": [
+   13.36,
+   103.86
+  ]
+ },
+ "MA": {
+  "city": "Marrakech",
+  "t": [
+   18,
+   20,
+   23,
+   25,
+   28,
+   33,
+   37,
+   37,
+   32,
+   27,
+   22,
+   19
+  ],
+  "best": [
+   3,
+   4,
+   5,
+   10,
+   11
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 70,
+  "see": [
+   "Marrakech medina and Jemaa el-Fnaa",
+   "Sahara camp at Merzouga",
+   "Chefchaouen, the blue city",
+   "Fes medina"
+  ],
+  "fest": [
+   [
+    5,
+    "Rose Festival, Kelaat M’Gouna"
+   ],
+   [
+    6,
+    "Gnaoua Festival, Essaouira"
+   ]
+  ],
+  "ll": [
+   31.63,
+   -7.99
+  ]
+ },
+ "EG": {
+  "city": "Cairo",
+  "t": [
+   19,
+   21,
+   24,
+   28,
+   32,
+   35,
+   35,
+   35,
+   33,
+   30,
+   25,
+   21
+  ],
+  "best": [
+   10,
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "days": [
+   8,
+   10
+  ],
+  "cost": 60,
+  "see": [
+   "Pyramids of Giza",
+   "Nile cruise from Luxor to Aswan",
+   "Abu Simbel",
+   "Red Sea diving"
+  ],
+  "fest": [
+   [
+    2,
+    "Abu Simbel sun festival (22 Feb and 22 Oct)"
+   ]
+  ],
+  "ll": [
+   30.04,
+   31.24
+  ]
+ },
+ "KE": {
+  "city": "Nairobi",
+  "t": [
+   25,
+   26,
+   25,
+   24,
+   22,
+   21,
+   21,
+   21,
+   24,
+   24,
+   23,
+   23
+  ],
+  "best": [
+   1,
+   2,
+   7,
+   8,
+   9,
+   10
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 180,
+  "see": [
+   "Masai Mara safari",
+   "Amboseli, with Kilimanjaro views",
+   "Diani beach",
+   "Lake Nakuru"
+  ],
+  "fest": [
+   [
+    7,
+    "Great Migration river crossings (Jul to Oct)"
+   ]
+  ],
+  "ll": [
+   -1.29,
+   36.82
+  ]
+ },
+ "TZ": {
+  "city": "Zanzibar",
+  "t": [
+   32,
+   32,
+   32,
+   30,
+   29,
+   29,
+   28,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "best": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "days": [
+   8,
+   12
+  ],
+  "cost": 150,
+  "see": [
+   "Serengeti and Ngorongoro Crater",
+   "Stone Town and Zanzibar beaches",
+   "Kilimanjaro trek"
+  ],
+  "fest": [
+   [
+    1,
+    "Wildebeest calving season (Jan to Feb)"
+   ],
+   [
+    2,
+    "Sauti za Busara music festival"
+   ]
+  ],
+  "ll": [
+   -6.16,
+   39.19
+  ]
+ },
+ "ZA": {
+  "city": "Cape Town",
+  "t": [
+   26,
+   27,
+   25,
+   23,
+   20,
+   18,
+   18,
+   18,
+   19,
+   21,
+   23,
+   25
+  ],
+  "best": [
+   2,
+   3,
+   4,
+   9,
+   10,
+   11
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 100,
+  "see": [
+   "Table Mountain and Cape Point",
+   "Kruger safari",
+   "Garden Route",
+   "Cape Winelands"
+  ],
+  "fest": [
+   [
+    1,
+    "Cape Town Minstrel Carnival"
+   ],
+   [
+    9,
+    "Whale season, Hermanus"
+   ]
+  ],
+  "ll": [
+   -33.92,
+   18.42
+  ]
+ },
+ "MU": {
+  "city": "Port Louis",
+  "t": [
+   30,
+   30,
+   30,
+   29,
+   27,
+   25,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "best": [
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "days": [
+   6,
+   8
+  ],
+  "cost": 140,
+  "see": [
+   "Le Morne and lagoon beaches",
+   "Seven Coloured Earth, Chamarel",
+   "Swimming with dolphins",
+   "Black River Gorges hikes"
+  ],
+  "fest": [
+   [
+    2,
+    "Maha Shivaratri (Feb/Mar)"
+   ],
+   [
+    3,
+    "Holi"
+   ]
+  ],
+  "ll": [
+   -20.16,
+   57.5
+  ]
+ },
+ "SC": {
+  "city": "Mahé",
+  "t": [
+   30,
+   30,
+   31,
+   31,
+   30,
+   29,
+   28,
+   28,
+   28,
+   29,
+   30,
+   30
+  ],
+  "best": [
+   4,
+   5,
+   10,
+   11
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 250,
+  "see": [
+   "Anse Source d’Argent, La Digue",
+   "Vallée de Mai, Praslin",
+   "Island-hopping"
+  ],
+  "fest": [
+   [
+    4,
+    "Seychelles Carnival"
+   ]
+  ],
+  "ll": [
+   -4.62,
+   55.45
+  ]
+ },
+ "US": {
+  "city": "New York",
+  "t": [
+   4,
+   5,
+   10,
+   17,
+   22,
+   27,
+   29,
+   29,
+   25,
+   18,
+   12,
+   6
+  ],
+  "best": [
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 250,
+  "see": [
+   "New York City",
+   "Grand Canyon and the national parks",
+   "San Francisco and the Pacific Coast Highway",
+   "Las Vegas"
+  ],
+  "fest": [
+   [
+    2,
+    "Mardi Gras, New Orleans (Feb/Mar)"
+   ],
+   [
+    7,
+    "Independence Day (4 Jul)"
+   ],
+   [
+    11,
+    "Thanksgiving parade, New York"
+   ]
+  ],
+  "ll": [
+   40.71,
+   -74.01
+  ]
+ },
+ "CA": {
+  "city": "Toronto",
+  "t": [
+   -1,
+   0,
+   5,
+   12,
+   19,
+   24,
+   27,
+   26,
+   22,
+   14,
+   7,
+   1
+  ],
+  "best": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 180,
+  "see": [
+   "Banff and Lake Louise",
+   "Niagara Falls",
+   "Vancouver and Whistler",
+   "Québec City old town"
+  ],
+  "fest": [
+   [
+    2,
+    "Québec Winter Carnival"
+   ],
+   [
+    7,
+    "Calgary Stampede"
+   ],
+   [
+    10,
+    "Autumn colours"
+   ]
+  ],
+  "ll": [
+   43.65,
+   -79.38
+  ]
+ },
+ "MX": {
+  "city": "Cancún",
+  "t": [
+   28,
+   29,
+   30,
+   32,
+   33,
+   33,
+   33,
+   33,
+   32,
+   31,
+   30,
+   28
+  ],
+  "best": [
+   11,
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "days": [
+   8,
+   12
+  ],
+  "cost": 90,
+  "see": [
+   "Chichén Itzá and Tulum ruins",
+   "Swimming in cenotes",
+   "Mexico City museums and food",
+   "Oaxaca"
+  ],
+  "fest": [
+   [
+    2,
+    "Carnival, Mazatlán"
+   ],
+   [
+    11,
+    "Día de Muertos (1 to 2 Nov)"
+   ]
+  ],
+  "ll": [
+   21.16,
+   -86.85
+  ]
+ },
+ "BR": {
+  "city": "Rio de Janeiro",
+  "t": [
+   30,
+   30,
+   29,
+   28,
+   26,
+   25,
+   25,
+   26,
+   25,
+   26,
+   28,
+   29
+  ],
+  "best": [
+   2,
+   4,
+   5,
+   6,
+   9,
+   10
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 90,
+  "see": [
+   "Sugarloaf and Christ the Redeemer, Rio",
+   "Iguaçu Falls",
+   "Salvador da Bahia",
+   "The Amazon from Manaus"
+  ],
+  "fest": [
+   [
+    2,
+    "Rio Carnival (Feb/Mar)"
+   ],
+   [
+    6,
+    "Festa Junina"
+   ]
+  ],
+  "ll": [
+   -22.91,
+   -43.17
+  ]
+ },
+ "PE": {
+  "city": "Cusco",
+  "t": [
+   19,
+   19,
+   19,
+   20,
+   20,
+   19,
+   19,
+   20,
+   20,
+   21,
+   21,
+   20
+  ],
+  "best": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "days": [
+   10,
+   14
+  ],
+  "cost": 80,
+  "see": [
+   "Machu Picchu",
+   "Sacred Valley and Cusco",
+   "Rainbow Mountain",
+   "Lake Titicaca"
+  ],
+  "fest": [
+   [
+    6,
+    "Inti Raymi, Cusco (24 Jun)"
+   ]
+  ],
+  "tip": "The Inca Trail closes every February for maintenance.",
+  "ll": [
+   -13.53,
+   -71.97
+  ]
+ },
+ "AR": {
+  "city": "Buenos Aires",
+  "t": [
+   30,
+   29,
+   26,
+   23,
+   19,
+   16,
+   15,
+   17,
+   19,
+   22,
+   26,
+   28
+  ],
+  "best": [
+   3,
+   4,
+   10,
+   11,
+   12
+  ],
+  "days": [
+   12,
+   16
+  ],
+  "cost": 90,
+  "see": [
+   "Tango in Buenos Aires",
+   "Perito Moreno Glacier, Patagonia",
+   "Iguazú Falls",
+   "Mendoza wine country"
+  ],
+  "fest": [
+   [
+    8,
+    "Buenos Aires Tango Festival"
+   ]
+  ],
+  "ll": [
+   -34.6,
+   -58.38
+  ]
+ },
+ "CR": {
+  "city": "San José",
+  "t": [
+   24,
+   25,
+   26,
+   27,
+   26,
+   26,
+   25,
+   25,
+   26,
+   25,
+   24,
+   24
+  ],
+  "best": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "days": [
+   8,
+   10
+  ],
+  "cost": 110,
+  "see": [
+   "Arenal volcano",
+   "Monteverde cloud forest",
+   "Manuel Antonio beaches",
+   "Ziplining and wildlife"
+  ],
+  "fest": [],
+  "ll": [
+   9.93,
+   -84.08
+  ]
+ },
+ "CO": {
+  "city": "Cartagena",
+  "t": [
+   31,
+   31,
+   31,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31
+  ],
+  "best": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "days": [
+   8,
+   12
+  ],
+  "cost": 60,
+  "see": [
+   "Cartagena’s walled city",
+   "The coffee region",
+   "Medellín",
+   "Tayrona National Park"
+  ],
+  "fest": [
+   [
+    2,
+    "Barranquilla Carnival (Feb/Mar)"
+   ],
+   [
+    8,
+    "Medellín Flower Festival"
+   ]
+  ],
+  "ll": [
+   10.39,
+   -75.48
+  ]
+ },
+ "AU": {
+  "city": "Sydney",
+  "t": [
+   26,
+   26,
+   25,
+   23,
+   20,
+   17,
+   17,
+   18,
+   20,
+   22,
+   24,
+   25
+  ],
+  "best": [
+   3,
+   4,
+   5,
+   9,
+   10,
+   11
+  ],
+  "days": [
+   14,
+   21
+  ],
+  "cost": 170,
+  "see": [
+   "Sydney Harbour",
+   "Great Barrier Reef",
+   "Uluru",
+   "Melbourne and the Great Ocean Road"
+  ],
+  "fest": [
+   [
+    5,
+    "Vivid Sydney (May to Jun)"
+   ],
+   [
+    12,
+    "New Year’s Eve fireworks, Sydney"
+   ]
+  ],
+  "ll": [
+   -33.87,
+   151.21
+  ]
+ },
+ "NZ": {
+  "city": "Auckland",
+  "t": [
+   24,
+   24,
+   23,
+   20,
+   18,
+   15,
+   14,
+   15,
+   16,
+   18,
+   20,
+   22
+  ],
+  "best": [
+   1,
+   2,
+   3,
+   11,
+   12
+  ],
+  "days": [
+   12,
+   16
+  ],
+  "cost": 160,
+  "see": [
+   "Milford Sound",
+   "Queenstown adventure sports",
+   "Hobbiton",
+   "Rotorua geothermal parks"
+  ],
+  "fest": [
+   [
+    2,
+    "Waitangi Day (6 Feb)"
+   ],
+   [
+    6,
+    "Matariki (Jun/Jul)"
+   ]
+  ],
+  "ll": [
+   -36.85,
+   174.76
+  ]
+ },
+ "FJ": {
+  "city": "Nadi",
+  "t": [
+   31,
+   31,
+   31,
+   30,
+   29,
+   28,
+   27,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "best": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "days": [
+   7,
+   10
+  ],
+  "cost": 150,
+  "see": [
+   "Mamanuca and Yasawa islands",
+   "Snorkelling and diving",
+   "Village visits"
+  ],
+  "fest": [
+   [
+    8,
+    "Hibiscus Festival, Suva"
+   ]
+  ],
+  "ll": [
+   -17.78,
+   177.42
+  ]
+ }
+}

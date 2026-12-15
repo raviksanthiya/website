@@ -1,0 +1,49 @@
+name: Trip finder data refresh
+
+# Weekly refresh of visa rules, exchange rates and public holidays for /trip-finder.
+# Climate averages rebuild every ~6 months, or on demand with the "climate" option.
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # Mondays 06:17 UTC
+  workflow_dispatch:
+    inputs:
+      climate:
+        description: "Also rebuild climate averages now"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "trip-finder/scripts/**"
+      - "trip-finder/data/guides.json"
+      - ".github/workflows/trip-finder-data.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trip-finder-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update data files
+        run: python3 trip-finder/scripts/update_data.py ${{ inputs.climate && '--climate' || '' }}
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- trip-finder/data; then
+            echo "No data changes."
+            exit 0
+          fi
+          git config user.name "trip-finder-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add trip-finder/data
+          git commit -m "Trip finder: weekly data refresh ($(date -u +%F))"
+          git push
