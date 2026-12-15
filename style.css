@@ -2850,3 +2850,22 @@ a {
 
 /* Experience cards show title, company and dates only */
 .timeline-company { margin-bottom: 0; }
+
+/* Live project link (Trip Finder card) */
+.project-link {
+    display: inline-block;
+    margin: 0.25rem 0 1rem;
+    padding: 0.6rem 1.3rem;
+    background: #ff6b9d;
+    color: #ffffff;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background var(--transition-speed), transform var(--transition-speed);
+}
+
+.project-link:hover,
+.project-link:focus-visible {
+    background: #ff4f88;
+    transform: translateY(-2px);
+}
