@@ -141,25 +141,6 @@ td.n{white-space:nowrap}
  </section>
 </main>
 
-<style>
-.faq{background:var(--bg1);padding:46px 0}
-.faq h2{font-size:clamp(28px,4vw,36px);color:var(--pink);text-align:center;margin-bottom:24px}
-.faq .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
-.faq article{background:#fff;border-radius:10px;padding:18px 20px;box-shadow:0 5px 20px var(--shadow)}
-.faq h3{font-size:19px;margin-bottom:6px}
-.faq p{margin:0;color:var(--mute);font-size:15px;line-height:1.7}
-</style>
-<section class="faq" aria-labelledby="faqT">
- <div class="wrap">
-  <h2 id="faqT">Frequently asked questions</h2>
-  <div class="grid">
-   <article><h3>Where does the visa status come from?</h3><p>From the open Passport Index dataset, which covers 199 passports. It's checked every Monday, and any changes for your passport over the last 8 weeks appear at the top of the page.</p></article>
-   <article><h3>Does a UK residence permit or US visa change anything?</h3><p>It can. Some countries give visa on arrival or visa-free entry to people holding a UK, US or Schengen visa or residence permit. This page goes by passport only, so check the destination's official site.</p></article>
-   <article><h3>How are the costs worked out?</h3><p>They're rough mid-range estimates per person per day, covering a place to stay, food and local transport, not flights. They're converted into your currency with weekly exchange rates from Frankfurter.</p></article>
-   <article><h3>How current is the weather and holiday information?</h3><p>Temperatures are 10-year averages from Open-Meteo, and public holidays come from Nager.Date for this year and next. Festival dates can move from year to year.</p></article>
-  </div>
- </div>
-</section>
 
 <style>
 dialog{border:0;border-radius:14px;padding:0;width:min(760px,calc(100% - 24px));max-height:calc(100% - 24px);background:#fff;color:var(--ink);box-shadow:0 20px 50px rgba(255,107,157,.25)}
@@ -203,7 +184,9 @@ footer p{margin:6px 0;max-width:95ch}
 <script>
 (async()=>{
 const j=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
-const [VISA,G,RATES,HOL,CLIM,CHG]=await Promise.all(['visa','guides','rates','holidays','climate','changes'].map(n=>j(`data/${n}.json`)));
+let [VISA,G,RATES,HOL,CLIM,CHG]=await Promise.all(['visa','guides','rates','holidays','climate','changes'].map(n=>j(`data/${n}.json`)));
+// No saved rates yet: ask Frankfurter directly (free, no key) so prices still show in local currency.
+if(!RATES||!RATES.rates)RATES=await fetch('https://api.frankfurter.dev/v1/latest?base=USD').then(r=>r.ok?r.json():null).then(d=>d&&d.rates?{date:d.date,rates:{...d.rates,USD:1}}:null).catch(()=>null);
 if(!VISA||!G){document.querySelector('#empty').textContent='Couldn’t load the travel data. Please refresh the page.';return}
 let measured=false;
 if(CLIM&&CLIM.highs)for(const c in CLIM.highs)if(G[c]){G[c].t=CLIM.highs[c];measured=true}
@@ -216,7 +199,7 @@ const nm=c=>{try{return DN?DN.of(c):c}catch(e){return c}};
 const codes=VISA.codes,vals=VISA.vals,CH='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const names=Object.fromEntries(codes.map(c=>[c,nm(c)]));
 const S={cit:'',mode:'visa',grp:'f',month:new Date().getMonth()+1,filt:'all',cur:''};
-let showAll=false;
+let showAll=false,openC='';
 const R=(RATES&&RATES.rates)||{USD:1};
 const EUR='AT BE CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL PT SI SK'.split(' ');
 const CUR={GB:'GBP',US:'USD',IN:'INR',AE:'AED',AU:'AUD',CA:'CAD',NZ:'NZD',SG:'SGD',MY:'MYR',JP:'JPY',CN:'CNY',HK:'HKD',KR:'KRW',TH:'THB',ID:'IDR',PH:'PHP',VN:'VND',LK:'LKR',PK:'PKR',BD:'BDT',NP:'NPR',SA:'SAR',QA:'QAR',KW:'KWD',BH:'BHD',OM:'OMR',ZA:'ZAR',NG:'NGN',KE:'KES',EG:'EGP',MA:'MAD',TR:'TRY',CH:'CHF',NO:'NOK',SE:'SEK',DK:'DKK',IS:'ISK',PL:'PLN',CZ:'CZK',HU:'HUF',RO:'RON',BG:'BGN',IL:'ILS',BR:'BRL',MX:'MXN',AR:'ARS',CL:'CLP',CO:'COP',PE:'PEN'};
@@ -316,7 +299,7 @@ function rMonth(){
 }
 function open(c){
  const st=status(c),d=G[c];
- $('#dlg').dataset.c=c;$('#dName').textContent=names[c];$('#dVisa').innerHTML=badge(st);
+ openC=c;$('#dName').textContent=names[c];$('#dVisa').innerHTML=badge(st);
  let h;
  if(!d)h=`<p class="note" style="font-size:15px">There's no travel guide for ${esc(names[c])} yet, but your visa status is shown above. Check the official government or embassy site for entry details.</p>`;
  else{
@@ -332,7 +315,7 @@ function open(c){
  $('#dBody').innerHTML=h;
  const dl=$('#dlg');try{dl.showModal()}catch(e){dl.setAttribute('open','')}
 }
-cur.addEventListener('change',()=>{S.cur=cur.value;save();render();const dl=$('#dlg');if(dl.open&&dl.dataset.c)open(dl.dataset.c)});
+cur.addEventListener('change',()=>{S.cur=cur.value;save();render();const dl=$('#dlg');if(dl.open&&openC)open(openC)});
 cit.addEventListener('change',()=>{S.cit=cit.value;showAll=false;save();render()});
 $('#mVisa').addEventListener('click',()=>{S.mode='visa';save();render()});
 $('#mMonth').addEventListener('click',()=>{S.mode='month';save();render()});
@@ -342,10 +325,11 @@ document.addEventListener('click',e=>{
  const g=e.target.closest('[data-g]');if(g){S.grp=g.dataset.g;showAll=false;save();rVisa();return}
  const m=e.target.closest('[data-m]');if(m){S.month=+m.dataset.m;save();rMonth();return}
  const f=e.target.closest('[data-f]');if(f){S.filt=f.dataset.f;save();rMonth();return}
- const c=e.target.closest('[data-c]');if(c)open(c.dataset.c);
+ const c=e.target.closest('button[data-c]');if(c)open(c.dataset.c);
 });
-$('#dClose').addEventListener('click',()=>{const dl=$('#dlg');dl.close?dl.close():dl.removeAttribute('open')});
-$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')e.target.close()});
+const closeDlg=()=>{const dl=$('#dlg');openC='';if(dl.close)dl.close();else dl.removeAttribute('open')};
+$('#dClose').addEventListener('click',e=>{e.stopPropagation();closeDlg()});
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')closeDlg()});
 $('#vUpd').textContent=`Visa rules updated ${VISA.updated||'weekly'}`;
 $('#upd').textContent=[`Visa rules updated ${VISA.updated||'recently'}`,RATES?`exchange rates from ${RATES.date}`:'prices in US dollars until exchange rates load',measured?`climate averages ${CLIM.years}`:'temperatures are estimates until the first refresh'].join(' · ')+'. Data refreshes every Monday.';
 render();
