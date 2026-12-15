@@ -121,7 +121,7 @@ document.querySelectorAll('.nav-link').forEach(link => {
 // ===================================
 // Smooth Scrolling & Active Nav Links
 // ===================================
-const sections = document.querySelectorAll('.section, .hero-section');
+const sections = document.querySelectorAll('.section, .hero-section, #skills');
 const navLinks = document.querySelectorAll('.nav-link');
 
 // Smooth scroll for all anchor links
