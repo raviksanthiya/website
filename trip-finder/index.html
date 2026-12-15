@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visa-smart trip finder</title>
+<meta name="claude:search" content="A travel planner that starts from your passport. Pick a citizenship to see which countries are visa-free, visa on arrival or visa required, or pick a month to see where is best to go then, each with a visa badge. Country guides show weather by month, best time to visit, sights, festivals, suggested trip length and a rough daily budget. Like a passport index combined with a where-to-go-when guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121315);--ink:light-dark(#1a1a1d,#eceef0);--mute:light-dark(#5d6168,#a3a8b0);--line:light-dark(#e3e1de,#2c2e32);--card:light-dark(#f6f4f2,#1b1d20);--wine:#7a1f35;--wine2:light-dark(#7a1f35,#c4566f);--teal:light-dark(#0b7b7d,#3cc2c4);--amber:light-dark(#a8640a,#e9a547);--free:light-dark(#dff1f1,#123435);--arr:light-dark(#fbecd6,#3a2a12);--req:light-dark(#f6e0e5,#3a1820)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0}
+button,select,input{font:inherit;font-size:16px}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--wine);color:#fff;padding:36px 0 30px}
+header h1{font-size:clamp(32px,5vw,50px);font-weight:700;max-width:16ch}
+header p{margin:10px 0 22px;max-width:60ch;color:#f3dfe4}
+.pick{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.pick label{display:grid;gap:6px;font-weight:600;font-size:14px;color:#f3dfe4}
+.pick select{min-height:48px;padding:0 14px;border-radius:10px;border:0;background:#fff;color:#1a1a1d;min-width:280px;max-width:100%}
+.pick select.cur{min-width:150px}
+.modes{display:flex;gap:6px;background:rgba(255,255,255,.12);padding:5px;border-radius:12px}
+.modes button{min-height:44px;padding:0 18px;border:0;border-radius:8px;background:none;color:#fff;font-weight:600;cursor:pointer}
+.modes button[aria-pressed=true]{background:#fff;color:var(--wine)}
+.modes button:disabled{opacity:.5;cursor:not-allowed}
+</style>
+<header>
+ <div class="wrap">
+  <h1>Where can your passport take you?</h1>
+  <p>Start with your citizenship. Then browse countries by visa type, or pick a month and see where's best to go, with the visa status beside every country.</p>
+  <div class="pick">
+   <label for="cit">Your citizenship (required)
+    <select id="cit"><option value="">Choose a citizenship…</option></select>
+   </label>
+   <label for="cur">Show prices in
+    <select id="cur" class="cur"></select>
+   </label>
+   <div class="modes" role="group" aria-label="How to explore">
+    <button id="mVisa" aria-pressed="true" disabled>By visa type</button>
+    <button id="mMonth" aria-pressed="false" disabled>By month</button>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+main{padding:28px 0 48px}
+.empty{padding:40px 0;color:var(--mute);font-size:18px;max-width:52ch}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.sum button{text-align:left;border:2px solid transparent;border-radius:14px;padding:16px 18px;cursor:pointer;color:var(--ink)}
+.sum b{display:block;font:700 clamp(30px,5vw,44px)/1 Outfit,sans-serif}
+.sum span{font-weight:600}
+.sum small{display:block;color:var(--mute);font-size:13px;margin-top:4px}
+.sum .f{background:var(--free)}.sum .a{background:var(--arr)}.sum .r{background:var(--req)}
+.sum button[aria-pressed=true]{border-color:var(--ink)}
+.f b{color:var(--teal)}.a b{color:var(--amber)}.r b{color:var(--wine2)}
+@media(max-width:600px){.sum{grid-template-columns:minmax(0,1fr)}.sum button{display:flex;align-items:center;gap:14px}.sum small{margin:0}}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px}
+.bar input{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:min(320px,100%)}
+.bar p{margin:0;color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);cursor:pointer}
+.chip.g{border-color:var(--teal);font-weight:600}
+.chip .dot{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.chip em{font-style:normal;font-size:13px;color:var(--mute)}
+h2.sec{font-size:22px;margin:22px 0 12px}
+.chg{background:var(--arr);border-radius:12px;padding:12px 16px;margin-bottom:18px;font-size:15px}
+.chg b{display:block;margin-bottom:4px}
+.chg ul{margin:0;padding-left:20px}
+</style>
+<main class="wrap">
+ <div id="empty" class="empty">Choose your citizenship above to see where you can go. It's the one thing every search needs, because visa rules depend on your passport, not where you live.</div>
+
+ <div id="chg" class="chg" hidden></div>
+ <section id="visaView" hidden>
+  <div class="sum" id="sum"></div>
+  <div class="bar"><input id="q" type="search" placeholder="Search countries" aria-label="Search countries"><p><span class="dot" style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal)"></span> Full travel guide available. Tap any country for details.</p></div>
+  <div id="list"></div>
+ </section>
+
+<style>
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin-bottom:14px}
+.months button{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font-weight:600;cursor:pointer;padding:0}
+.months button[aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:#fff}
+@media(max-width:700px){.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.filt button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px;display:grid;gap:8px;cursor:pointer;text-align:left;border:1px solid transparent;color:var(--ink)}
+.card:hover{border-color:var(--line)}
+.card .top{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.card h3{font-size:21px}
+.card .row{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute)}
+.card .row b{color:var(--ink);font-weight:600}
+.card .fest{font-size:14px;color:var(--wine2);font-weight:600}
+.badge{display:inline-block;font-size:12.5px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.badge.f{background:var(--free);color:var(--teal)}.badge.a{background:var(--arr);color:var(--amber)}.badge.r{background:var(--req);color:var(--wine2)}
+</style>
+ <section id="monthView" hidden>
+  <div class="months" id="months" role="group" aria-label="Month of travel"></div>
+  <div class="filt" id="filt" role="group" aria-label="Filter by visa"></div>
+  <div class="grid" id="mGrid"></div>
+  <p id="mNote" class="empty" hidden></p>
+ </section>
+</main>
+
+<style>
+dialog{border:0;border-radius:18px;padding:0;width:min(760px,calc(100% - 24px));max-height:calc(100% - 24px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(10,10,12,.55)}
+.dh{background:var(--wine);color:#fff;padding:22px 24px;display:flex;justify-content:space-between;gap:12px;align-items:start}
+.dh h2{font-size:34px}
+.dh p{margin:6px 0 0;color:#f3dfe4}
+.x{min-width:44px;min-height:44px;border:0;border-radius:10px;background:rgba(255,255,255,.15);color:#fff;font-size:22px;cursor:pointer}
+.db{padding:20px 24px 26px;display:grid;gap:22px}
+.db h3{font-size:18px;margin-bottom:10px}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.keys div{background:var(--card);border-radius:12px;padding:12px 14px}
+.keys b{display:block;font:700 24px/1.1 Outfit,sans-serif}
+.keys span{font-size:13px;color:var(--mute)}
+@media(max-width:560px){.keys{grid-template-columns:minmax(0,1fr)}}
+.clim{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;height:150px}
+.clim div{display:flex;flex-direction:column;justify-content:end;align-items:center;height:100%;font-size:12px;color:var(--mute)}
+.clim i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:var(--line)}
+.clim .b i{background:var(--teal)}
+.clim .b{color:var(--ink);font-weight:600}
+.clim em{font-style:normal;font-size:11.5px;margin-bottom:3px}
+.db ul{margin:0;padding-left:20px}
+.db li{margin:4px 0}
+.fl{display:grid;gap:6px}
+.fl div{display:flex;gap:12px}
+.fl b{flex:none;width:58px;color:var(--wine2)}
+.tip{background:var(--card);border-radius:12px;padding:12px 14px;font-size:15px}
+.noguide{color:var(--mute)}
+</style>
+<dialog id="dlg" aria-labelledby="dName">
+ <div class="dh"><div><h2 id="dName"></h2><p id="dVisa"></p></div><button class="x" id="dClose" aria-label="Close">×</button></div>
+ <div class="db" id="dBody"></div>
+</dialog>
+
+<style>
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);font-size:14px}
+footer p{margin:6px 0;max-width:90ch}
+footer a{color:var(--teal)}
+</style>
+<footer class="wrap">
+ <p><b>Visa data:</b> the open <a href="https://github.com/ilyankou/passport-index-dataset">Passport Index dataset</a>, covering 199 passports. Rules change often, and residence permits (for example a UK or US visa) can unlock extra options this doesn't show. Always check the destination's official government or embassy site before booking.</p>
+ <p><b>Guides:</b> weather is the average daily high in the main city named, from <a href="https://open-meteo.com/">Open-Meteo</a> historical data once the weekly refresh has run. Budgets are rough mid-range estimates per person per day, covering a place to stay, food and local transport, not flights, set in US dollars and converted with <a href="https://frankfurter.dev/">Frankfurter</a> exchange rates. Public holidays come from <a href="https://date.nager.at/">Nager.Date</a>. Festival dates move year to year.</p>
+ <p id="upd"></p>
+</footer>
+
+<script>
+(async()=>{
+const j=u=>fetch(u,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+const [VISA,G,RATES,HOL,CLIM,CHG]=await Promise.all(['visa','guides','rates','holidays','climate','changes'].map(n=>j(`data/${n}.json`)));
+if(!VISA||!G){document.querySelector('#empty').textContent='Couldn’t load the travel data. Please refresh the page.';return}
+let measured=false;
+if(CLIM&&CLIM.highs)for(const c in CLIM.highs)if(G[c]){G[c].t=CLIM.highs[c];measured=true}
+const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const ML=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let DN;try{DN=new Intl.DisplayNames(['en'],{type:'region'})}catch(e){}
+const nm=c=>{try{return DN?DN.of(c):c}catch(e){return c}};
+const codes=VISA.codes,vals=VISA.vals,CH='abcdefghijklmnopqrstuvwxyzABCDEFGHIJ';
+const names=Object.fromEntries(codes.map(c=>[c,nm(c)]));
+const S={cit:'',mode:'visa',grp:'f',month:new Date().getMonth()+1,filt:'all',cur:''};
+const R=(RATES&&RATES.rates)||{USD:1};
+const EUR='AT BE CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL PT SI SK'.split(' ');
+const CUR={GB:'GBP',US:'USD',IN:'INR',AE:'AED',AU:'AUD',CA:'CAD',NZ:'NZD',SG:'SGD',MY:'MYR',JP:'JPY',CN:'CNY',HK:'HKD',KR:'KRW',TH:'THB',ID:'IDR',PH:'PHP',VN:'VND',LK:'LKR',PK:'PKR',BD:'BDT',NP:'NPR',SA:'SAR',QA:'QAR',KW:'KWD',BH:'BHD',OM:'OMR',ZA:'ZAR',NG:'NGN',KE:'KES',EG:'EGP',MA:'MAD',TR:'TRY',CH:'CHF',NO:'NOK',SE:'SEK',DK:'DKK',IS:'ISK',PL:'PLN',CZ:'CZK',HU:'HUF',RO:'RON',BG:'BGN',IL:'ILS',BR:'BRL',MX:'MXN',AR:'ARS',CL:'CLP',CO:'COP',PE:'PEN'};
+const TZ={'Europe/London':'GB','Asia/Kolkata':'IN','Asia/Calcutta':'IN','Asia/Dubai':'AE','America/New_York':'US','America/Chicago':'US','America/Denver':'US','America/Los_Angeles':'US','America/Toronto':'CA','Australia/Sydney':'AU','Australia/Melbourne':'AU','Asia/Singapore':'SG','Asia/Tokyo':'JP','Pacific/Auckland':'NZ','Asia/Kuala_Lumpur':'MY','Europe/Dublin':'IE','Europe/Paris':'FR','Europe/Berlin':'DE','Europe/Madrid':'ES','Europe/Rome':'IT','Europe/Amsterdam':'NL','Europe/Zurich':'CH','Asia/Riyadh':'SA','Asia/Qatar':'QA','Africa/Johannesburg':'ZA','Asia/Colombo':'LK','Asia/Karachi':'PK','Asia/Dhaka':'BD'};
+function guessCur(){
+ let reg='';
+ for(const l of (navigator.languages||[navigator.language||''])){const m=/[-_]([A-Za-z]{2})\b/.exec(l);if(m){reg=m[1].toUpperCase();break}}
+ if(!reg){try{reg=TZ[Intl.DateTimeFormat().resolvedOptions().timeZone]||''}catch(e){}}
+ const c=EUR.includes(reg)?'EUR':CUR[reg];
+ return c&&R[c]?c:'USD';
+}
+let CN;try{CN=new Intl.DisplayNames(['en'],{type:'currency'})}catch(e){}
+const nice=v=>v<20?Math.round(v):v<200?Math.round(v/5)*5:v<2000?Math.round(v/10)*10:v<20000?Math.round(v/100)*100:v<200000?Math.round(v/1000)*1000:Math.round(v/10000)*10000;
+function money(usd){
+ const c=R[S.cur]?S.cur:'USD',v=nice(usd*R[c]);
+ try{return new Intl.NumberFormat(undefined,{style:'currency',currency:c,maximumFractionDigits:0}).format(v)}catch(e){return c+' '+v.toLocaleString()}
+}
+try{Object.assign(S,JSON.parse(localStorage.getItem('tripfinder')||'{}'))}catch(e){}
+if(!R[S.cur])S.cur=guessCur();
+const save=()=>{try{localStorage.setItem('tripfinder',JSON.stringify(S))}catch(e){}};
+function status(dest){
+ const row=VISA.rows[S.cit];if(!row)return null;
+ const v=vals[CH.indexOf(row[codes.indexOf(dest)])];
+ if(v==='-1')return{g:'home',l:'Your own country'};
+ if(/^\d+$/.test(v))return{g:'f',l:`Visa free · ${v} days`};
+ if(v==='visa free')return{g:'f',l:'Visa free'};
+ if(v==='eta')return{g:'f',l:'Visa free · ETA online first'};
+ if(v==='visa on arrival')return{g:'a',l:'Visa on arrival'};
+ if(v==='e-visa')return{g:'r',l:'Visa needed · e-visa online'};
+ if(v==='no admission')return{g:'r',l:'No entry for this passport'};
+ return{g:'r',l:'Visa needed'};
+}
+const todayS=(()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`})();
+function hols(c,month){const L=(HOL&&HOL.byCountry&&HOL.byCountry[c])||[];const up=L.filter(h=>h[0]>=todayS);const pool=(up.length?up:L).slice().sort((a,b)=>a[0].localeCompare(b[0]));const seen=new Set();return pool.filter(h=>(!month||+h[0].slice(5,7)===month)&&!seen.has(h[1])&&seen.add(h[1]))}
+const GN={f:'Visa free',a:'Visa on arrival',r:'Visa needed'};
+const badge=st=>`<span class="badge ${st.g}">${esc(st.l)}</span>`;
+const cit=$('#cit');
+cit.insertAdjacentHTML('beforeend',codes.slice().sort((a,b)=>names[a].localeCompare(names[b])).map(c=>`<option value="${c}">${esc(names[c])}</option>`).join(''));
+const cur=$('#cur');
+{const ks=Object.keys(R).sort((a,b)=>a.localeCompare(b));const lab=k=>{let n='';try{n=CN?CN.of(k):''}catch(e){}return n&&n!==k?`${k} · ${n}`:k};
+ cur.innerHTML=ks.map(k=>`<option value="${esc(k)}">${esc(lab(k))}</option>`).join('');cur.value=S.cur;}
+cur.addEventListener('change',()=>{S.cur=cur.value;save();render();const dl=$('#dlg');if(dl.open&&dl.dataset.c)open(dl.dataset.c)});
+function render(){
+ const has=!!VISA.rows[S.cit];cit.value=has?S.cit:'';
+ $('#mVisa').disabled=$('#mMonth').disabled=!has;
+ $('#mVisa').setAttribute('aria-pressed',S.mode==='visa');$('#mMonth').setAttribute('aria-pressed',S.mode==='month');
+ $('#empty').hidden=has;$('#visaView').hidden=!has||S.mode!=='visa';$('#monthView').hidden=!has||S.mode!=='month';
+ if(!has){$('#chg').hidden=true;return}rChg();S.mode==='visa'?rVisa():rMonth();
+}
+function rChg(){
+ const it=[];for(const e of ((CHG&&CHG.log)||[]))for(const x of e.items)if(x[0]===S.cit)it.push([e.date,x[1],x[2],x[3]]);
+ const lab=v=>/^\d+$/.test(v)?`visa free ${v} days`:v==='-1'?'own country':v;
+ const el=$('#chg');el.hidden=!it.length;
+ if(it.length)el.innerHTML=`<b>Visa rule changes for this passport in the last 8 weeks</b><ul>${it.slice(-12).reverse().map(x=>`<li>${esc(names[x[1]]||x[1])}: ${esc(lab(x[2]))} → <b style="display:inline">${esc(lab(x[3]))}</b> <span style="color:var(--mute)">(${esc(x[0])})</span></li>`).join('')}</ul>`;
+}
+function groups(){const o={f:[],a:[],r:[]};for(const c of codes){const s=status(c);if(s&&o[s.g])o[s.g].push(c)}return o}
+function rVisa(){
+ const o=groups();
+ $('#sum').innerHTML=['f','a','r'].map(g=>`<button class="${g}" data-g="${g}" aria-pressed="${S.grp===g}"><b>${o[g].length}</b><div><span>${GN[g]}</span><small>${g==='f'?'Just go (some need a quick online ETA)':g==='a'?'Get the visa when you land':'Apply before you travel'}</small></div></button>`).join('');
+ const q=$('#q').value.trim().toLowerCase();
+ const list=o[S.grp].filter(c=>!q||names[c].toLowerCase().includes(q)).sort((a,b)=>(!!G[b]-!!G[a])||names[a].localeCompare(names[b]));
+ const chip=c=>{const st=status(c);const extra=st.l.includes('·')?st.l.split('·')[1].trim():'';return`<button class="chip${G[c]?' g':''}" data-c="${c}">${G[c]?'<span class="dot"></span>':''}${esc(names[c])}${extra?` <em>${esc(extra)}</em>`:''}</button>`};
+ const gd=list.filter(c=>G[c]),ot=list.filter(c=>!G[c]);
+ $('#list').innerHTML=(list.length?'':'<p class="empty">No countries match.</p>')+(gd.length?`<h2 class="sec">With travel guides (${gd.length})</h2><div class="chips">${gd.map(chip).join('')}</div>`:'')+(ot.length?`<h2 class="sec">All other countries (${ot.length})</h2><div class="chips">${ot.map(chip).join('')}</div>`:'');
+}
+function rMonth(){
+ $('#months').innerHTML=M.map((m,i)=>`<button data-m="${i+1}" aria-pressed="${S.month===i+1}" aria-label="${ML[i]}">${m}</button>`).join('');
+ const all=Object.keys(G).filter(c=>G[c].best.includes(S.month)&&status(c)&&status(c).g!=='home');
+ const cnt=g=>all.filter(c=>status(c).g===g).length;
+ $('#filt').innerHTML=[['all',`All (${all.length})`],['f',`Visa free (${cnt('f')})`],['a',`On arrival (${cnt('a')})`],['r',`Visa needed (${cnt('r')})`]].map(([k,l])=>`<button data-f="${k}" aria-pressed="${S.filt===k}">${l}</button>`).join('');
+ const ord={f:0,a:1,r:2};
+ const L=all.filter(c=>S.filt==='all'||status(c).g===S.filt).sort((a,b)=>ord[status(a).g]-ord[status(b).g]||names[a].localeCompare(names[b]));
+ $('#mGrid').innerHTML=L.map(c=>{const d=G[c],f=d.fest.filter(x=>x[0]===S.month).map(x=>x[1]);return`<button class="card" data-c="${c}"><div class="top"><h3>${esc(names[c])}</h3>${badge(status(c))}</div><div class="row"><span><b>${d.t[S.month-1]}°C</b> in ${esc(d.city)}</span><span><b>${d.days[0]}–${d.days[1]}</b> days</span><span><b>${money(d.cost)}</b>/day</span></div>${f.length?`<div class="fest">${esc(f.join(' · '))}</div>`:''}${(()=>{const h=hols(c,S.month).slice(0,2);return h.length?`<div class="row">Public holiday: ${esc(h.map(x=>x[1]).join(', '))}</div>`:''})()}<div class="row">${esc(d.see.slice(0,2).join(' · '))}</div></button>`}).join('');
+ const n=$('#mNote');n.hidden=!!L.length;n.textContent=L.length?'':`None of our guided destinations are at their best in ${ML[S.month-1]} for this filter. Try another month or show all.`;
+}
+function open(c){
+ const st=status(c),d=G[c];
+ $('#dlg').dataset.c=c;$('#dName').textContent=names[c];$('#dVisa').innerHTML=badge(st);
+ let h;
+ if(!d)h=`<p class="noguide">There's no travel guide for ${esc(names[c])} yet, but your visa status is shown above.</p>`;
+ else{
+  const mx=Math.max(...d.t),mn=Math.min(...d.t)-8;
+  const bm=d.best.slice().sort((a,b)=>a-b).map(m=>ML[m-1]).join(', ');
+  h=`<div class="keys"><div><b>${d.days[0]}–${d.days[1]} days</b><span>Suggested trip length</span></div><div><b>${money(d.cost)}/day</b><span>Rough mid-range cost per person</span></div><div><b>${money(d.cost*d.days[0])}–${money(d.cost*d.days[1])}</b><span>Rough trip total, excluding flights</span></div></div>
+  <div><h3>Best time to go: ${esc(bm)}</h3><div class="clim" aria-label="Average daily high by month in ${esc(d.city)}">${d.t.map((t,i)=>`<div class="${d.best.includes(i+1)?'b':''}"><em>${t}°</em><i style="height:${Math.max(6,(t-mn+2)/(mx-mn+2)*100)}%"></i>${M[i][0]}</div>`).join('')}</div><p style="margin:8px 0 0;font-size:13px;color:var(--mute)">Average daily high in ${esc(d.city)}, °C${measured?`, ${esc(CLIM.years)} average`:''}. Highlighted months are the best time to visit.</p></div>
+  <div><h3>Things to see</h3><ul>${d.see.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>
+  ${d.fest.length?`<div><h3>Festivals and events</h3><div class="fl">${d.fest.slice().sort((a,b)=>a[0]-b[0]).map(f=>`<div><b>${M[f[0]-1]}</b><span>${esc(f[1])}</span></div>`).join('')}</div></div>`:''}
+  ${(()=>{const h=hols(c).slice(0,8);return h.length?`<div><h3>Upcoming public holidays</h3><div class="fl">${h.map(x=>`<div><b>${esc(new Date(x[0]+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}</b><span>${esc(x[1])}</span></div>`).join('')}</div></div>`:''})()}
+  ${d.tip?`<div class="tip">${esc(d.tip)}</div>`:''}`;
+ }
+ $('#dBody').innerHTML=h;
+ const dl=$('#dlg');try{dl.showModal()}catch(e){dl.setAttribute('open','')}
+}
+cit.addEventListener('change',()=>{S.cit=cit.value;save();render()});
+$('#mVisa').addEventListener('click',()=>{S.mode='visa';save();render()});
+$('#mMonth').addEventListener('click',()=>{S.mode='month';save();render()});
+$('#q').addEventListener('input',rVisa);
+document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-g]');if(g){S.grp=g.dataset.g;save();rVisa();return}
+ const m=e.target.closest('[data-m]');if(m){S.month=+m.dataset.m;save();rMonth();return}
+ const f=e.target.closest('[data-f]');if(f){S.filt=f.dataset.f;save();rMonth();return}
+ const c=e.target.closest('[data-c]');if(c)open(c.dataset.c);
+});
+$('#dClose').addEventListener('click',()=>{const dl=$('#dlg');dl.close?dl.close():dl.removeAttribute('open')});
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')e.target.close()});
+$('#upd').textContent=[`Visa rules updated ${VISA.updated||'recently'}`,RATES?`exchange rates from ${RATES.date}`:'exchange rates not loaded yet, so prices show in US dollars',measured?`climate ${CLIM.years}`:'temperatures are estimates until the first refresh'].join(' · ')+'. Data refreshes every Monday.';
+render();
+})();
+</script>
+</body>
+</html>
