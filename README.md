@@ -33,7 +33,6 @@ santhiyaravi/
 ├── index.html          # Main HTML structure
 ├── style.css           # All styling and responsive design
 ├── script.js           # Interactive features and animations
-├── Santhiya_resume.pdf # Downloadable resume
 ├── Image/              # Profile photos and project images
 │   └── Featured-projects/
 └── README.md           # Project documentation
